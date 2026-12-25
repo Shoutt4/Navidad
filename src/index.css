@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta navideña */
+  --color-lino: #E4E3D3;
+  --color-rosa-ponche: #ED8997;
+  --color-rojo-fiesta: #D62B33;
+  --color-pino-profundo: #154734;
+  --color-oro-viejo: #BD8B13;
+  --color-champan: #F2DFA7;
+
+  /* Tipografías manuscritas del álbum */
+  --font-hand: 'Caveat', 'Segoe Print', 'Comic Sans MS', cursive;
+  --font-note: 'Kalam', 'Segoe Print', 'Comic Sans MS', cursive;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes code-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: var(--color-lino);
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
